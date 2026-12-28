@@ -8,3 +8,12 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Local configuration and generated files
+.env
+.env.*
+!.env.example
+node_modules/
+.venv/
+*.pyc
+library.txt
